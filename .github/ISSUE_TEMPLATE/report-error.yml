@@ -1,0 +1,26 @@
+name: Report an error
+description: Something on the list or on openalternative.org is wrong.
+title: "Error: "
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page, or the product and the project.
+      placeholder: https://openalternative.org/alternatives/notion/
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Page that shows it
+      description: The project's own README, documentation or licence file.
+      placeholder: https://github.com/owner/project/blob/main/LICENSE
+    validations:
+      required: true

@@ -1,0 +1,59 @@
+name: Suggest a project
+description: An open source project that can replace a well-known product. Makers are welcome to suggest their own.
+title: "Suggest: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Free, with no account beyond GitHub. We check every suggestion against the project's own pages, so not every one is listed, and there is no fixed answer time. A listing cannot be bought.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: The project's address on GitHub.
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: input
+    id: product
+    attributes:
+      label: Product it replaces
+      description: One product. Open another suggestion for a second one.
+      placeholder: Notion
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page that says so
+      description: The project's own README, website or documentation.
+      placeholder: https://example.org/compare/notion
+    validations:
+      required: true
+  - type: textarea
+    id: sentence
+    attributes:
+      label: Sentence on that page
+      description: Copy it word for word. It has to name the product.
+      placeholder: An open source alternative to Notion.
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Your part in the project
+      options:
+        - I make or maintain it
+        - I use it
+        - Neither
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send
+      options:
+        - label: Its licence is approved by the Open Source Initiative.
+          required: true
+        - label: It is not archived, and it has 250 or more stars or a release in the last 12 months.
+          required: true
