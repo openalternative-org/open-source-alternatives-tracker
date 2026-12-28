@@ -2,7 +2,7 @@
 
 Open source replacements for 374 well-known products. Each row shows up to 3 alternatives, best ranked first; the last column opens the full ranking with activity, licence changes and self-hosting needs.
 
-Data as of 2026-12-28, from [openalternative.org](https://openalternative.org/). Independent. Not affiliated with openalternative.co.
+Data as of 2026-12-28, from [openalternative.org](https://openalternative.org/).
 
 ## Contents
 
